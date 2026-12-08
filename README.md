@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Yichung Shao
+- 👋 Hi
 - 👀 I’m interested in Machine learning, Data science, particularly in their applications aimed at enhancing happiness and well-being.
 - 🌱 I’m currently learning Scikit-learn, Scientific computing. 
 - 📫 How to reach me: y3shao@uwaterloo.ca
